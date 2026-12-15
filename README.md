@@ -2,6 +2,8 @@
 
 TV Show Explorer is a browser-based app for discovering TV shows and actors, exploring episode and cast information, and keeping track of what you want to watch.
 
+![TV Show Explorer interface](screenshots/tv-show-explorer.png)
+
 ## Purpose
 
 The app lets you:
@@ -11,6 +13,10 @@ The app lets you:
 - Explore an actor's TV filmography and discover related shows.
 - Save favorite shows and organize a watchlist.
 - Mark episodes as watched and track progress in the Continue Watching view.
+
+## Process
+
+I started with a basic version that could search for a TV show and show its information. Once that was working, I added features that made it more useful to me, like saving favorites, keeping a watchlist, and tracking episodes I had watched. I also added a way to explore an actor from a show's cast and find other TV shows they appeared in. Since this is a TV show app, actor discovery focuses on TV appearances rather than movies.
 
 ## Data collection
 

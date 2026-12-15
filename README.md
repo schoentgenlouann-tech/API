@@ -47,7 +47,13 @@ The app consists of `index.html`, `styles.css`, and `app.js`.
 
 ## Learning
 
-This project demonstrates how to build a multi-view browser app using a public API without a backend or framework. A key challenge is that show and actor pages depend on several related API responses; the app loads these asynchronously, caches responses during the session, and displays status messages when requests fail. Browser `localStorage` provides a simple way to persist personal viewing data without creating accounts.
+Before this project, I wasn't really sure what an API was or how an app gets information from somewhere else. Working on TV Show Explorer helped me understand it by using one: the app asks TVmaze for show and actor information and then displays what comes back.
+
+Some things I learned along the way:
+
+- I learned that coding a feature usually means breaking it into smaller steps, trying them out, and fixing problems as they come up. I didn't need to understand the whole app at once.
+- I learned that a page may need to wait for information from the API before it can show everything. For example, show and actor pages can use several related responses, and the app needs to handle cases where a request takes time or fails.
+- I used GitHub Copilot to help me understand unfamiliar code and work through questions when I got stuck. I also had to try the changes in the app and check that they did what I expected.
 
 ## Limitations and assistance
 
